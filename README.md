@@ -24,3 +24,4 @@ An 'Awesome List' of websites/apps to check out for Remote Jobs.
 |    | Site                                                                                                           | Description                                                   |
  |----|-------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------|
 | ❇️ | [Supporting Roles](https://supportingroles.io/) | Focusing on remote support roles only.        |
+| ❇️ | [Second Summit](https://secondsummit.ai/jobs/customer-support-and-success/remote/) | U.S. remote customer support and success roles from employer career pages, with pay ranges when posted. |
